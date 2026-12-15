@@ -1,1 +1,12 @@
-{"hosting":{"cleanUrls":true,"ignore":["firebase.json","**/.*","**/node_modules/**"],"public":"public","trailingSlash":false}}
+{
+  "hosting": {
+    "cleanUrls": true,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "public": "public",
+    "trailingSlash": false
+  }
+}
